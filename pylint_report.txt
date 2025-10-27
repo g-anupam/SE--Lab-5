@@ -1,8 +1,4 @@
-************* Module inventory_system
-inventory_system.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-inventory_system.py:47:4: W0603: Using the global statement (global-statement)
-inventory_system.py:80:0: C0116: Missing function or method docstring (missing-function-docstring)
 
-------------------------------------------------------------------
-Your code has been rated at 9.52/10 (previous run: 4.80/10, +4.72)
+-------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 9.52/10, +0.48)
 
